@@ -1,0 +1,12 @@
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 编辑器使用过程中产生的备份/导出（不应进仓库）
+*.bak.html
+*.backup.html
+
+# 本地测试产物
+edited.html
